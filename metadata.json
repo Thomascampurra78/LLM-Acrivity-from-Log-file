@@ -1,0 +1,5 @@
+{
+  "name": "LogTrace FTP Analyzer",
+  "description": "A professional web log analysis tool that connects via FTP to retrieve and visualize access logs from the last 30 days, categorizing traffic by user agents and bot activity.",
+  "requestFramePermissions": []
+}
